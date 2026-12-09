@@ -8,10 +8,10 @@
 - NULL values found in several columns such as 'Industry', 'Job Title', 'Race', 'Gender', etc. Although some of these values are within columns that can be utilized to find additional key information during analysis, the missing percentage per column indicates low severity for crucial key information columns being no greather than 1% of missing / bad data. 
 
 ##### Original Fields & Data Types
-'Timestamp', 
-'How old are you?', 
-'What industry do you work in?', 
-'Job title', 
+- 'Timestamp', 
+- 'How old are you?', 
+- 'What industry do you work in?', 
+- 'Job title', 
 'If your job title needs additional context, please clarify here:', 
 "What is your annual salary? (You'll indicate the currency in a later question. If you are part-time or hourly, please enter an annualized equivalent -- what you would earn if you worked the job 40 hours a week, 52 weeks a year.)", 
 'How much additional monetary compensation do you get, if any (for example, bonuses or overtime in an average year)? Please only include monetary compensation here, not the value of benefits.' = int, 
