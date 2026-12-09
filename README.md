@@ -8,6 +8,7 @@
 - NULL values found in several columns such as 'Industry', 'Job Title', 'Race', 'Gender', etc. Although some of these values are within columns that can be utilized to find additional key information during analysis, the missing percentage per column indicates low severity for crucial key information columns being no greather than 1% of missing / bad data. 
 
 ##### Original Fields & Data Types
+Data Types Summary: float(1), str(17)
 - 'Timestamp', 
 - 'How old are you?', 
 - 'What industry do you work in?', 
@@ -26,7 +27,6 @@
 - 'What is your highest level of education completed?', 
 - 'What is your gender?', 
 - 'What is your race? (Choose all that apply.)'
-Data Types Summary: float(1), str(17)
 
 ##### Adjusted Fields & Data Types
 Data Types Summary: date(1), str(8), int(2), float(2)
