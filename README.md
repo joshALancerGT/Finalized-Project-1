@@ -29,6 +29,7 @@
 Data Types Summary: float(1), str(17)
 
 ##### Adjusted Fields & Data Types
+Data Types Summary: date(1), str(8), int(2), float(2)
 - Timestamp = date,
 - Age = int,
 - Industry = str,
@@ -42,7 +43,7 @@ Data Types Summary: float(1), str(17)
 - Highest Level of Education = str,
 - Gender = str,
 - Race = str
-Data Types Summary: date(1), str(8), int(2), float(2)
+
 
 
 ## Sources
