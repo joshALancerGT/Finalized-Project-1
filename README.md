@@ -14,16 +14,16 @@ script ran:
 result = pd.concat([df.isnull().sum(), df.isnull().mean() * 100], axis=1)
 result.columns = ['NULL_Count','%']
 print(result)
-                  NULL_Count         %
-YEAR                       0  0.000000
-MONTH                      0  0.000000
-SUPPLIER                 234  0.064279
-ITEM CODE                  0  0.000000
-ITEM DESCRIPTION           0  0.000000
-ITEM TYPE                  1  0.000275
-RETAIL SALES               9  0.002472
-RETAIL TRANSFERS           0  0.000000
-WAREHOUSE SALES            0  0.000000
+                    NULL_Count         %
+  YEAR                       0  0.000000
+  MONTH                      0  0.000000
+  SUPPLIER                 234  0.064279
+  ITEM CODE                  0  0.000000
+  ITEM DESCRIPTION           0  0.000000
+  ITEM TYPE                  1  0.000275
+  RETAIL SALES               9  0.002472
+  RETAIL TRANSFERS           0  0.000000
+  WAREHOUSE SALES            0  0.000000
 - 234 NULLS found in SUPPLIER column. Only contributes .06% towards the database
 
 ### Source(s)
