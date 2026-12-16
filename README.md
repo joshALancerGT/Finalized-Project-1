@@ -9,6 +9,7 @@ script ran: 'print(df.sample(7))'. several times for quick glimpse of values wit
 - RETAIL TRANSFERS col values display whole numbers, unable to find reason for str data type. Consider updating values to INT
 - WAREHOUSE SALES col values display whole numbers, unable to find reason for str data type. Consider updating values to INT
 - ITEM DESCRIPTION includes volume / unit of measurement - consider separating unit of measurement from description (if necessary only)
+- noticed outliers with WAREHOUSE SALES with a value as high as 4,438.00 as well as -58. Additionally, noted inconsistent output. Whole number 4,438.00 was output with decimals whereas other whole number outputs do not include the decimal
 
 script ran: 
 
@@ -41,6 +42,7 @@ script(s) ran: print(df['ITEM TYPE'].unique())
 
 script(s) ran: print(df[df['ITEM TYPE'].isnull()])
 - outputs of those distinct values are NULL
+- same can be done fore RETAIL SALES
 
 ### Source(s)
 https://catalog.data.gov/dataset/electric-vehicle-population-data
