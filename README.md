@@ -44,5 +44,19 @@ script(s) ran: print(df[df['ITEM TYPE'].isnull()])
 - outputs of those distinct values are NULL
 - same can be done fore RETAIL SALES
 
+script(s) ran:
+months_per_year = df.groupby('YEAR')['MONTH'].unique()
+print(months_per_year)
+
+    YEAR
+    2017               [12, 11, 10, 9, 8, 7, 6]
+    2018                                 [2, 1]
+    2019    [11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+    2020                           [9, 7, 3, 1]
+    2026                       [11, 9, 8, 7, 6]
+    Name: MONTH, dtype: object
+  - output displays which months each year contains
+  - allows analyst to see 2019 is the only year that contained all months aside from Dec, perhaps where a significant amount of data is under
+
 ### Source(s)
 https://catalog.data.gov/dataset/electric-vehicle-population-data
