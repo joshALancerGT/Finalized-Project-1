@@ -56,8 +56,8 @@ print(months_per_year)
     2026                       [11, 9, 8, 7, 6]
     Name: MONTH, dtype: object
   - output displays which months each year contains
-  - allows analyst to see 2019 is the only year that contained all months aside from Dec, perhaps where a significant amount of data is under
+  - allows analyst to see that no year is complete, while also displaying 2021-2025 not being included / missing
   - pd.crosstab(df["YEAR"], df["MONTH"]) allows us to see amount of data within each month / each year
 
 ### Source(s)
-https://catalog.data.gov/dataset/electric-vehicle-population-data
+https://catalog.data.gov/dataset/warehouse-and-retail-sales
