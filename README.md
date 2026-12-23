@@ -59,5 +59,62 @@ print(months_per_year)
   - allows analyst to see that no year is complete, while also displaying 2021-2025 not being included / missing
   - pd.crosstab(df["YEAR"], df["MONTH"]) allows us to see amount of data within each month / each year
 
+### Conversion Testing
+errors='coerce turns anything that cannot be read as a # into a NaN instead of raising an error
+converted = pd.to_numeric(df['RETAIL SALES'], errors='coerce') 
+
+converted is a new series, failed is True where original had a value but produced NaN during conversion (rows that stop the column from being numeric)
+failed = df['RETAIL SALES'].notna() & converted.isna()
+
+print(failed.sum())
+print(df.loc[failed, 'RETAIL SALES'].sample(44))
+
+    44
+    195263    1,291.69
+    271264    1,170.00
+    117867    1,004.00
+    79153     2,739.00
+    3432      1,208.51
+    353754    1,249.00
+    340492    1,005.20
+    143274    1,417.00
+    353735    1,138.36
+    60095     1,231.24
+    302156    1,101.39
+    26280     1,035.00
+    119706    1,615.23
+    155686    1,198.00
+    45002     2,923.00
+    33947     2,192.00
+    106780    1,110.76
+    67964     1,445.00
+    82854     1,816.49
+    313658    1,063.00
+    157919    1,293.00
+    168177    1,494.00
+    71583     1,482.17
+    104907    1,033.00
+    340514    1,364.00
+    180544    1,373.00
+    56380     2,666.00
+    273351    1,616.60
+    355759    1,080.89
+    221397    1,201.40
+    22998     1,809.00
+    133043    1,084.00
+    169899    1,710.80
+    37260     1,199.43
+    11611     1,570.00
+    157443    1,022.00
+    145031    1,752.45
+    15020     1,168.43
+    315630    1,065.28
+    107299    1,118.00
+    46773     1,059.00
+    69981     1,174.00
+    182371    1,072.67
+    48400     1,327.43
+    Name: RETAIL SALES, dtype: str
+
 ### Source(s)
 https://catalog.data.gov/dataset/warehouse-and-retail-sales
